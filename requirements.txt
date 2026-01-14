@@ -1,0 +1,22 @@
+# Medical AI Analyzer - Requirements
+
+# For web interface (required for app.py)
+streamlit>=1.25.0
+
+# For Machine Learning models (required for AI features)
+scikit-learn>=1.2.0
+numpy>=1.24.0
+pandas>=2.0.0
+joblib>=1.2.0
+
+# For X-Ray analysis (required for X-Ray analyzer)
+tensorflow>=2.13.0
+Pillow>=10.0.0
+
+# Optional: For enhanced text processing
+# nltk>=3.8
+# spacy>=3.4.0
+
+# Installation:
+# pip install streamlit scikit-learn numpy pandas joblib tensorflow Pillow
+

@@ -1,0 +1,391 @@
+{
+  "normal_ranges": {
+    "hemoglobin": {
+      "min": 12.0,
+      "max": 17.5,
+      "unit": "g/dL",
+      "description": "Hemoglobin level"
+    },
+    "hematocrit": {
+      "min": 36.0,
+      "max": 52.0,
+      "unit": "%",
+      "description": "Hematocrit percentage"
+    },
+    "rbc": {
+      "min": 4.5,
+      "max": 6.0,
+      "unit": "million/μL",
+      "description": "Red blood cell count"
+    },
+    "wbc": {
+      "min": 4.5,
+      "max": 11.0,
+      "unit": "thousand/μL",
+      "description": "White blood cell count"
+    },
+    "platelets": {
+      "min": 150,
+      "max": 450,
+      "unit": "thousand/μL",
+      "description": "Platelet count"
+    },
+    "glucose": {
+      "min": 70,
+      "max": 100,
+      "unit": "mg/dL",
+      "description": "Fasting blood glucose"
+    },
+    "creatinine": {
+      "min": 0.6,
+      "max": 1.2,
+      "unit": "mg/dL",
+      "description": "Serum creatinine"
+    },
+    "bun": {
+      "min": 7,
+      "max": 20,
+      "unit": "mg/dL",
+      "description": "Blood urea nitrogen"
+    },
+    "sodium": {
+      "min": 135,
+      "max": 145,
+      "unit": "mEq/L",
+      "description": "Serum sodium"
+    },
+    "potassium": {
+      "min": 3.5,
+      "max": 5.0,
+      "unit": "mEq/L",
+      "description": "Serum potassium"
+    },
+    "calcium": {
+      "min": 8.5,
+      "max": 10.5,
+      "unit": "mg/dL",
+      "description": "Serum calcium"
+    },
+    "iron": {
+      "min": 60,
+      "max": 170,
+      "unit": "μg/dL",
+      "description": "Serum iron"
+    },
+    "ferritin": {
+      "min": 15,
+      "max": 200,
+      "unit": "ng/mL",
+      "description": "Serum ferritin"
+    },
+    "vitamin_d": {
+      "min": 30,
+      "max": 100,
+      "unit": "ng/mL",
+      "description": "25-OH Vitamin D"
+    },
+    "vitamin_b12": {
+      "min": 200,
+      "max": 900,
+      "unit": "pg/mL",
+      "description": "Vitamin B12"
+    },
+    "folate": {
+      "min": 4.0,
+      "max": 20.0,
+      "unit": "ng/mL",
+      "description": "Folate/Folic Acid"
+    },
+    "tsh": {
+      "min": 0.4,
+      "max": 4.0,
+      "unit": "mIU/L",
+      "description": "Thyroid Stimulating Hormone"
+    },
+    "t3": {
+      "min": 80,
+      "max": 200,
+      "unit": "ng/dL",
+      "description": "Triiodothyronine"
+    },
+    "t4": {
+      "min": 4.5,
+      "max": 12.0,
+      "unit": "μg/dL",
+      "description": "Thyroxine"
+    },
+    "alt": {
+      "min": 7,
+      "max": 56,
+      "unit": "U/L",
+      "description": "Alanine Aminotransferase"
+    },
+    "ast": {
+      "min": 10,
+      "max": 40,
+      "unit": "U/L",
+      "description": "Aspartate Aminotransferase"
+    },
+    "bilirubin": {
+      "min": 0.1,
+      "max": 1.2,
+      "unit": "mg/dL",
+      "description": "Total bilirubin"
+    },
+    "cholesterol": {
+      "min": 0,
+      "max": 200,
+      "unit": "mg/dL",
+      "description": "Total cholesterol"
+    },
+    "ldl": {
+      "min": 0,
+      "max": 100,
+      "unit": "mg/dL",
+      "description": "LDL cholesterol"
+    },
+    "hdl": {
+      "min": 40,
+      "max": 100,
+      "unit": "mg/dL",
+      "description": "HDL cholesterol"
+    },
+    "triglycerides": {
+      "min": 0,
+      "max": 150,
+      "unit": "mg/dL",
+      "description": "Triglycerides"
+    }
+  },
+  "disease_patterns": {
+    "Iron Deficiency Anemia": {
+      "description": "Anemia caused by insufficient iron levels",
+      "indicators": {
+        "hemoglobin": {
+          "condition": "low",
+          "threshold": 12.0,
+          "weight": 3.0
+        },
+        "hematocrit": {
+          "condition": "low",
+          "threshold": 36.0,
+          "weight": 2.5
+        },
+        "iron": {
+          "condition": "low",
+          "threshold": 60,
+          "weight": 4.0
+        },
+        "ferritin": {
+          "condition": "low",
+          "threshold": 15,
+          "weight": 4.5
+        },
+        "rbc": {
+          "condition": "low",
+          "threshold": 4.5,
+          "weight": 2.0
+        }
+      }
+    },
+    "Vitamin D Deficiency": {
+      "description": "Insufficient vitamin D levels, can cause bone weakness",
+      "indicators": {
+        "vitamin_d": {
+          "condition": "low",
+          "threshold": 30,
+          "weight": 5.0
+        },
+        "calcium": {
+          "condition": "low",
+          "threshold": 8.5,
+          "weight": 2.0
+        }
+      }
+    },
+    "Vitamin B12 Deficiency": {
+      "description": "Insufficient B12 levels, can cause anemia and neurological issues",
+      "indicators": {
+        "vitamin_b12": {
+          "condition": "low",
+          "threshold": 200,
+          "weight": 5.0
+        },
+        "hemoglobin": {
+          "condition": "low",
+          "threshold": 12.0,
+          "weight": 2.0
+        },
+        "rbc": {
+          "condition": "low",
+          "threshold": 4.5,
+          "weight": 1.5
+        }
+      }
+    },
+    "Folate Deficiency": {
+      "description": "Insufficient folate levels, can cause megaloblastic anemia",
+      "indicators": {
+        "folate": {
+          "condition": "low",
+          "threshold": 4.0,
+          "weight": 5.0
+        },
+        "hemoglobin": {
+          "condition": "low",
+          "threshold": 12.0,
+          "weight": 2.0
+        }
+      }
+    },
+    "Diabetes (Type 2)": {
+      "description": "High blood sugar levels indicating possible diabetes",
+      "indicators": {
+        "glucose": {
+          "condition": "high",
+          "threshold": 100,
+          "weight": 5.0
+        }
+      }
+    },
+    "Hypothyroidism": {
+      "description": "Underactive thyroid gland",
+      "indicators": {
+        "tsh": {
+          "condition": "high",
+          "threshold": 4.0,
+          "weight": 4.0
+        },
+        "t3": {
+          "condition": "low",
+          "threshold": 80,
+          "weight": 3.0
+        },
+        "t4": {
+          "condition": "low",
+          "threshold": 4.5,
+          "weight": 3.0
+        }
+      }
+    },
+    "Hyperthyroidism": {
+      "description": "Overactive thyroid gland",
+      "indicators": {
+        "tsh": {
+          "condition": "low",
+          "threshold": 0.4,
+          "weight": 4.0
+        },
+        "t3": {
+          "condition": "high",
+          "threshold": 200,
+          "weight": 3.0
+        },
+        "t4": {
+          "condition": "high",
+          "threshold": 12.0,
+          "weight": 3.0
+        }
+      }
+    },
+    "Liver Disease": {
+      "description": "Possible liver dysfunction or damage",
+      "indicators": {
+        "alt": {
+          "condition": "high",
+          "threshold": 56,
+          "weight": 3.5
+        },
+        "ast": {
+          "condition": "high",
+          "threshold": 40,
+          "weight": 3.5
+        },
+        "bilirubin": {
+          "condition": "high",
+          "threshold": 1.2,
+          "weight": 3.0
+        }
+      }
+    },
+    "Kidney Disease": {
+      "description": "Possible kidney dysfunction",
+      "indicators": {
+        "creatinine": {
+          "condition": "high",
+          "threshold": 1.2,
+          "weight": 4.0
+        },
+        "bun": {
+          "condition": "high",
+          "threshold": 20,
+          "weight": 3.0
+        }
+      }
+    },
+    "Hyperlipidemia": {
+      "description": "High cholesterol and lipid levels",
+      "indicators": {
+        "cholesterol": {
+          "condition": "high",
+          "threshold": 200,
+          "weight": 3.0
+        },
+        "ldl": {
+          "condition": "high",
+          "threshold": 100,
+          "weight": 4.0
+        },
+        "triglycerides": {
+          "condition": "high",
+          "threshold": 150,
+          "weight": 3.0
+        }
+      }
+    },
+    "Leukopenia": {
+      "description": "Low white blood cell count, may indicate infection or immune issues",
+      "indicators": {
+        "wbc": {
+          "condition": "low",
+          "threshold": 4.5,
+          "weight": 5.0
+        }
+      }
+    },
+    "Thrombocytopenia": {
+      "description": "Low platelet count, may cause bleeding issues",
+      "indicators": {
+        "platelets": {
+          "condition": "low",
+          "threshold": 150,
+          "weight": 5.0
+        }
+      }
+    },
+    "Anemia (General)": {
+      "description": "Low red blood cell count or hemoglobin",
+      "indicators": {
+        "hemoglobin": {
+          "condition": "low",
+          "threshold": 12.0,
+          "weight": 4.0
+        },
+        "hematocrit": {
+          "condition": "low",
+          "threshold": 36.0,
+          "weight": 3.0
+        },
+        "rbc": {
+          "condition": "low",
+          "threshold": 4.5,
+          "weight": 3.0
+        }
+      }
+    }
+  }
+}
+
+
+
+
